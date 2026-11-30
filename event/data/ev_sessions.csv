@@ -195,6 +195,17 @@ php,2026-11-25,직접,직접 유입,(direct),(none),(direct),mobile,2,1,0,1,157,
 php,2026-11-25,UTM 캠페인,네이버 검색광고,naver,php_cpc,2610,mobile,2,2,2,2,76,6
 php,2026-11-25,UTM 캠페인,가비아CNS 로그인 배너,gabiacns,site_login,phpupgrade,desktop,1,1,1,1,6,1
 php,2026-11-25,UTM 캠페인,네이버 검색광고,naver,php_cpc,2610,desktop,1,1,1,0,6,1
+php,2026-11-26,UTM 캠페인,네이버 검색광고,naver,php_cpc,2610,desktop,4,4,3,4,200,7
+php,2026-11-26,직접,직접 유입,(direct),(none),(direct),desktop,3,3,3,0,0,3
+php,2026-11-27,직접,직접 유입,(direct),(none),(direct),desktop,5,5,5,1,63,5
+php,2026-11-27,UTM 캠페인,네이버 검색광고,naver,php_cpc,2610,desktop,3,3,3,3,217,6
+php,2026-11-27,UTM 캠페인,네이버 검색광고,naver,php_cpc,2610,mobile,2,2,2,2,43,2
+php,2026-11-28,직접,직접 유입,(direct),(none),(direct),desktop,3,3,3,0,0,3
+php,2026-11-28,UTM 캠페인,네이버 검색광고,naver,php_cpc,2610,desktop,1,1,1,1,73,16
+php,2026-11-28,UTM 캠페인,네이버 검색광고,naver,php_cpc,2610,mobile,1,1,1,0,3,1
+php,2026-11-29,직접,직접 유입,(direct),(none),(direct),desktop,1,1,1,0,0,1
+php,2026-11-29,UTM 캠페인,가비아 프리홈 메인 배너,freehome,main_banner,phpupgrade,desktop,1,1,1,1,22,2
+php,2026-11-30,UTM 캠페인,네이버 검색광고,naver,php_cpc,2610,mobile,1,1,1,0,4,1
 skinopen,2026-11-02,UTM 캠페인,퍼스트몰 솔루션 대시보드,firstmall,solution_dashboard,review,desktop,2,1,0,2,145,16
 skinopen,2026-11-02,UTM 캠페인,네이버 블로그,naver,blog_post,2611skin,desktop,2,2,2,2,125,3
 skinopen,2026-11-02,직접,직접 유입,(direct),(none),(direct),desktop,1,1,0,0,0,1
@@ -309,5 +320,17 @@ startup,2026-11-25,직접,직접 유입,(direct),(none),(direct),mobile,1,0,0,0,
 startup,2026-11-25,UTM 캠페인,클릭엔 팝업,clickn,referral,(referral),desktop,1,1,0,1,16,1
 startup,2026-11-25,UTM 캠페인,클릭엔 솔루션 대시보드,clickn,solution_dashboard,2027startup,desktop,1,1,1,0,0,1
 startup,2026-11-25,UTM 캠페인,클릭엔 팝업,clickn,solution_popup,2027startup,desktop,1,1,1,1,47,3
-startup,2026-11-26,직접,직접 유입,(direct),(none),(direct),desktop,1,1,1,1,20,1
-startup,2026-11-26,UTM 캠페인,가비아 메인 배너,gabia,main_banner,2027startup,desktop,1,1,1,1,99,2
+startup,2026-11-26,UTM 캠페인,가비아 메인 배너,gabia,main_banner,2027startup,desktop,8,8,7,5,883,11
+startup,2026-11-26,UTM 캠페인,가비아 메인 배너,gabia,main_banner,2027startup,mobile,6,5,5,2,35,7
+startup,2026-11-26,직접,직접 유입,(direct),(none),(direct),desktop,4,4,3,3,292,11
+startup,2026-11-26,UTM 캠페인,카카오 채널 메시지,kakao,channel_message,2027startup,tablet,2,1,0,1,0,2
+startup,2026-11-26,UTM 캠페인,가비아 GNB 배너,gabia,gnb_banner,2027startup,desktop,1,1,1,0,1,1
+startup,2026-11-26,UTM 캠페인,카카오 채널 메시지,kakao,channel_message,2027startup,mobile,1,1,1,1,117,1
+startup,2026-11-27,UTM 캠페인,가비아 메인 배너,gabia,main_banner,2027startup,desktop,11,11,10,5,221,16
+startup,2026-11-27,UTM 캠페인,가비아 메인 배너,gabia,main_banner,2027startup,mobile,2,2,2,2,255,2
+startup,2026-11-28,UTM 캠페인,가비아 메인 배너,gabia,main_banner,2027startup,desktop,5,5,4,3,772,7
+startup,2026-11-28,UTM 캠페인,가비아 GNB 배너,gabia,gnb_banner,2027startup,desktop,1,1,1,1,23,1
+startup,2026-11-28,UTM 캠페인,가비아 메인 배너,gabia,main_banner,2027startup,mobile,1,1,1,1,18,1
+startup,2026-11-29,UTM 캠페인,가비아 메인 배너,gabia,main_banner,2027startup,desktop,4,4,3,2,94,5
+startup,2026-11-29,UTM 캠페인,가비아 메인 배너,gabia,main_banner,2027startup,mobile,4,3,3,2,86,6
+startup,2026-11-30,UTM 캠페인,가비아 메인 배너,gabia,main_banner,2027startup,desktop,1,1,1,1,40,4
