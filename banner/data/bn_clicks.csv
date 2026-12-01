@@ -106,3 +106,229 @@ site,date,event,kind,click_class,location,action,title,position,device,page,clic
 퍼스트몰,2026-11-25,banner_control_click,control,firstmall-top-banner-close,상단 띠배너,닫기,,,tablet,/introduce/firstmall/prem,1,1
 퍼스트몰,2026-11-25,banner_control_click,control,firstmall-top-banner-hide,상단 띠배너,숨기기,,,desktop,/customer/patch,1,1
 퍼스트몰,2026-11-25,banner_control_click,control,firstmall-top-banner-viewall,상단 띠배너,전체보기,,,desktop,/,1,1
+가비아커머스,2026-11-26,banner_control_click,control,gabiacns-main-banner-arr-next,메인 배너,다음 화살표,,,desktop,/,8,1
+가비아커머스,2026-11-26,banner_control_click,control,gabiacns-submain-banner-arr-next,서브메인 배너,다음 화살표,,,desktop,/global/amazon,2,1
+가비아커머스,2026-11-26,banner_click,cta,gabiacns-main-banner-cta,메인 배너,배너 클릭,가비아 @ 창업지원센터 2027 입주사 모집,1,desktop,/,1,1
+가비아커머스,2026-11-26,banner_click,cta,gabiacns-submain-banner-cta,서브메인 배너,배너 클릭,"세계 최대 온라인 쇼핑몰, 아마존 입점",2,desktop,/global/amazon,1,1
+가비아커머스,2026-11-26,banner_control_click,control,gabiacns-main-banner-arr-prev,메인 배너,이전 화살표,,,desktop,/,1,1
+클릭엔,2026-11-26,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/mypage,59,30
+클릭엔,2026-11-26,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/,11,10
+클릭엔,2026-11-26,banner_control_click,control,clickn-quick-banner-hide,퀵 배너,숨기기,,,desktop,/mypage,11,9
+클릭엔,2026-11-26,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/template/homepage,5,4
+클릭엔,2026-11-26,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/,5,5
+클릭엔,2026-11-26,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/template/custom,4,4
+클릭엔,2026-11-26,banner_control_click,control,clickn-top-banner-arr-next,상단 띠배너,다음 화살표,,,desktop,/intro/design,4,1
+클릭엔,2026-11-26,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/template,3,3
+클릭엔,2026-11-26,banner_control_click,control,clickn-top-banner-hide,상단 띠배너,숨기기,,,desktop,/,3,3
+클릭엔,2026-11-26,banner_click,cta,clickn-top-banner-cta,상단 띠배너,배너 클릭,운영비 월 최대 10만원 할인,1,desktop,/,2,2
+클릭엔,2026-11-26,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/customer/qna,2,2
+클릭엔,2026-11-26,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/intro/homepage,2,2
+클릭엔,2026-11-26,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/price,2,2
+클릭엔,2026-11-26,banner_control_click,control,clickn-top-banner-arr-next,상단 띠배너,다음 화살표,,,desktop,/additional,2,1
+클릭엔,2026-11-26,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/customer/qna,2,2
+클릭엔,2026-11-26,banner_click,cta,clickn-main-banner-cta,메인 배너,배너 클릭,월 5천원으로 시작하는 나만의 앱!,4,desktop,/,1,1
+클릭엔,2026-11-26,banner_click,cta,clickn-main-banner-cta,메인 배너,배너 클릭,전문가가 다 해주는 홈페이지 제작,1,desktop,/,1,1
+클릭엔,2026-11-26,banner_click,cta,clickn-main-banner-cta,메인 배너,배너 클릭,클릭엔을 선택한 고객의 이야기를 확인해보세요,2,desktop,/,1,1
+클릭엔,2026-11-26,banner_click,cta,clickn-quick-banner-cta,퀵 배너,배너 클릭,월 5천원으로 시작하는 나만의 앱!,5,desktop,/ai_editor,1,1
+클릭엔,2026-11-26,banner_click,cta,clickn-top-banner-cta,상단 띠배너,배너 클릭,상품명 하나로 상세페이지 완성,2,desktop,/intro/design,1,1
+클릭엔,2026-11-26,banner_click,cta,clickn-top-banner-cta,상단 띠배너,배너 클릭,상품명 하나로 상세페이지 완성,2,desktop,/template,1,1
+클릭엔,2026-11-26,banner_click,cta,clickn-top-banner-cta,상단 띠배너,배너 클릭,운영비 월 최대 10만원 할인,1,desktop,/mypage,1,1
+클릭엔,2026-11-26,banner_click,cta,clickn-top-banner-cta,상단 띠배너,배너 클릭,운영비 월 최대 10만원 할인,1,desktop,/template,1,1
+클릭엔,2026-11-26,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/ai_assist,1,1
+클릭엔,2026-11-26,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/customer/notice,1,1
+클릭엔,2026-11-26,banner_control_click,control,clickn-quick-banner-hide,퀵 배너,숨기기,,,desktop,/,1,1
+클릭엔,2026-11-26,banner_control_click,control,clickn-quick-banner-hide,퀵 배너,숨기기,,,desktop,/template/custom,1,1
+클릭엔,2026-11-26,banner_control_click,control,clickn-top-banner-arr-prev,상단 띠배너,이전 화살표,,,desktop,/intro/design,1,1
+클릭엔,2026-11-26,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/case,1,1
+클릭엔,2026-11-26,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/customer/qna/174,1,1
+클릭엔,2026-11-26,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/mypage,1,1
+클릭엔,2026-11-26,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/template,1,1
+클릭엔,2026-11-26,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/template/homepage,1,1
+클릭엔,2026-11-26,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,mobile,/template/custom,1,1
+클릭엔,2026-11-26,banner_control_click,control,clickn-top-banner-hide,상단 띠배너,숨기기,,,desktop,/additional,1,1
+클릭엔,2026-11-26,banner_control_click,control,clickn-top-banner-hide,상단 띠배너,숨기기,,,desktop,/mypage,1,1
+클릭엔,2026-11-26,banner_control_click,control,clickn-top-banner-hide,상단 띠배너,숨기기,,,desktop,/template,1,1
+퍼스트몰,2026-11-26,banner_control_click,control,firstmall-top-banner-arr-next,상단 띠배너,다음 화살표,,,desktop,/,28,1
+퍼스트몰,2026-11-26,banner_control_click,control,firstmall-top-banner-close,상단 띠배너,닫기,,,desktop,/,7,7
+퍼스트몰,2026-11-26,banner_control_click,control,firstmall-main-banner-pagination,메인 배너,페이지 점,,,desktop,/,6,3
+퍼스트몰,2026-11-26,banner_control_click,control,firstmall-top-banner-arr-prev,상단 띠배너,이전 화살표,,,desktop,/,6,1
+퍼스트몰,2026-11-26,banner_click,cta,firstmall-submain-banner-cta,서브메인 배너,배너 클릭,믿고 쓰는 똑똑한 퍼스트몰,1,desktop,/introduce/firstmall/prem,5,1
+퍼스트몰,2026-11-26,banner_click,cta,firstmall-main-banner-cta,메인 배너,배너 클릭,복잡한 쇼핑몰 세팅 끝! 이제 사장님은 판매에만 집중하세요,1,desktop,/,4,3
+퍼스트몰,2026-11-26,banner_click,cta,firstmall-submain-banner-cta,서브메인 배너,배너 클릭,원하는대로 필요한 기능만 쏙쏙!,1,desktop,/introduce/firstmall/aren,2,1
+퍼스트몰,2026-11-26,banner_control_click,control,firstmall-gnb-banner-pagination,GNB 배너,페이지 점,,,desktop,/,2,1
+퍼스트몰,2026-11-26,banner_control_click,control,firstmall-top-banner-close,상단 띠배너,닫기,,,desktop,/customer/1to1,2,2
+퍼스트몰,2026-11-26,banner_click,cta,firstmall-main-banner-cta,메인 배너,배너 클릭,AI 답변에 내 상품을 노출하세요,2,desktop,/,1,1
+퍼스트몰,2026-11-26,banner_click,cta,firstmall-main-banner-cta,메인 배너,배너 클릭,퍼스트몰이 처음이라면 퍼드림 서비스와 함께하세요,4,desktop,/,1,1
+퍼스트몰,2026-11-26,banner_click,cta,firstmall-top-banner-cta,상단 띠배너,배너 클릭,상품명 하나로 상세페이지 완성,1,desktop,/,1,1
+퍼스트몰,2026-11-26,banner_click,cta,firstmall-top-banner-cta,상단 띠배너,배너 클릭,상품명 하나로 상세페이지 완성,1,desktop,/customer/patch,1,1
+퍼스트몰,2026-11-26,banner_click,cta,firstmall-top-banner-cta,상단 띠배너,배너 클릭,상품명 하나로 상세페이지 완성,1,mobile,/introduce/firstmall/price,1,1
+퍼스트몰,2026-11-26,banner_click,cta,firstmall-top-banner-cta,상단 띠배너,배너 클릭,"택배비 한 건부터 2,800원~",5,desktop,/,1,1
+퍼스트몰,2026-11-26,banner_control_click,control,firstmall-top-banner-close,상단 띠배너,닫기,,,desktop,/customer/faq,1,1
+퍼스트몰,2026-11-26,banner_control_click,control,firstmall-top-banner-close,상단 띠배너,닫기,,,desktop,/customer/notice/27485,1,1
+퍼스트몰,2026-11-26,banner_control_click,control,firstmall-top-banner-close,상단 띠배너,닫기,,,desktop,/functions/order/1,1,1
+퍼스트몰,2026-11-26,banner_control_click,control,firstmall-top-banner-hide,상단 띠배너,숨기기,,,desktop,/,1,1
+퍼스트몰,2026-11-26,banner_control_click,control,firstmall-top-banner-hide,상단 띠배너,숨기기,,,desktop,/myshop/shops/700026426/view,1,1
+가비아커머스,2026-11-27,banner_control_click,control,gabiacns-main-banner-arr-prev,메인 배너,이전 화살표,,,desktop,/,3,1
+가비아커머스,2026-11-27,banner_click,cta,gabiacns-main-banner-cta,메인 배너,배너 클릭,알리바바닷컴에서 사면 현금이 돌아와요,4,desktop,/,1,1
+가비아커머스,2026-11-27,banner_click,cta,gabiacns-submain-banner-cta,서브메인 배너,배너 클릭,카카오 광고 공식 파트너사 선정 🎉,1,desktop,/ads/agency,1,1
+가비아커머스,2026-11-27,banner_control_click,control,gabiacns-submain-banner-arr-next,서브메인 배너,다음 화살표,,,desktop,/ads/agency,1,1
+클릭엔,2026-11-27,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/mypage,42,31
+클릭엔,2026-11-27,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/,17,11
+클릭엔,2026-11-27,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/,12,10
+클릭엔,2026-11-27,banner_control_click,control,clickn-main-banner-pagination,메인 배너,페이지 점,,,desktop,/,10,1
+클릭엔,2026-11-27,banner_control_click,control,clickn-quick-banner-hide,퀵 배너,숨기기,,,desktop,/mypage,9,9
+클릭엔,2026-11-27,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/price,7,4
+클릭엔,2026-11-27,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/template/homepage,6,4
+클릭엔,2026-11-27,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/mypage,6,5
+클릭엔,2026-11-27,banner_control_click,control,clickn-top-banner-hide,상단 띠배너,숨기기,,,desktop,/,6,6
+클릭엔,2026-11-27,banner_control_click,control,clickn-top-banner-hide,상단 띠배너,숨기기,,,desktop,/mypage,6,6
+클릭엔,2026-11-27,banner_click,cta,clickn-main-banner-cta,메인 배너,배너 클릭,전문가가 다 해주는 홈페이지 제작,1,desktop,/,4,4
+클릭엔,2026-11-27,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/customer/qna,4,3
+클릭엔,2026-11-27,banner_control_click,control,clickn-top-banner-arr-next,상단 띠배너,다음 화살표,,,desktop,/mypage,4,2
+클릭엔,2026-11-27,banner_click,cta,clickn-main-banner-cta,메인 배너,배너 클릭,클릭엔을 선택한 고객의 이야기를 확인해보세요,2,desktop,/,2,2
+클릭엔,2026-11-27,banner_click,cta,clickn-top-banner-cta,상단 띠배너,배너 클릭,상품명 하나로 상세페이지 완성,2,desktop,/mypage,2,2
+클릭엔,2026-11-27,banner_click,cta,clickn-top-banner-cta,상단 띠배너,배너 클릭,상품명 하나로 상세페이지 완성,2,desktop,/price,2,2
+클릭엔,2026-11-27,banner_control_click,control,clickn-main-banner-play-toggle,메인 배너,재생/정지,,,desktop,/,2,1
+클릭엔,2026-11-27,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/event/clickn2026,2,2
+클릭엔,2026-11-27,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/template/custom,2,2
+클릭엔,2026-11-27,banner_control_click,control,clickn-quick-banner-hide,퀵 배너,숨기기,,,desktop,/,2,2
+클릭엔,2026-11-27,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/customer/qna,2,2
+클릭엔,2026-11-27,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/event/clickn2026,2,2
+클릭엔,2026-11-27,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/template/homepage,2,1
+클릭엔,2026-11-27,banner_click,cta,clickn-main-banner-cta,메인 배너,배너 클릭,AI 어시스트로 더 빠르고 스마트하게,3,desktop,/,1,1
+클릭엔,2026-11-27,banner_click,cta,clickn-quick-banner-cta,퀵 배너,배너 클릭,클릭엔 이용료 정기 결제로 편하게!,4,desktop,/mypage,1,1
+클릭엔,2026-11-27,banner_click,cta,clickn-top-banner-cta,상단 띠배너,배너 클릭,상품명 하나로 상세페이지 완성,2,desktop,/template/shoppingmall,1,1
+클릭엔,2026-11-27,banner_click,cta,clickn-top-banner-cta,상단 띠배너,배너 클릭,운영비 월 최대 10만원 할인,1,desktop,/,1,1
+클릭엔,2026-11-27,banner_click,cta,clickn-top-banner-cta,상단 띠배너,배너 클릭,운영비 월 최대 10만원 할인,1,mobile,/template,1,1
+클릭엔,2026-11-27,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/additional,1,1
+클릭엔,2026-11-27,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/case,1,1
+클릭엔,2026-11-27,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/intro/homepage,1,1
+클릭엔,2026-11-27,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/template,1,1
+클릭엔,2026-11-27,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/template/shoppingmall,1,1
+클릭엔,2026-11-27,banner_control_click,control,clickn-quick-banner-hide,퀵 배너,숨기기,,,desktop,/event/clickn2026,1,1
+클릭엔,2026-11-27,banner_control_click,control,clickn-quick-banner-hide,퀵 배너,숨기기,,,desktop,/template,1,1
+클릭엔,2026-11-27,banner_control_click,control,clickn-quick-banner-hide,퀵 배너,숨기기,,,desktop,/template/homepage,1,1
+클릭엔,2026-11-27,banner_control_click,control,clickn-top-banner-arr-prev,상단 띠배너,이전 화살표,,,desktop,/price,1,1
+클릭엔,2026-11-27,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/ai_assist,1,1
+클릭엔,2026-11-27,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/customer/notice/view/1385049524,1,1
+클릭엔,2026-11-27,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/template,1,1
+클릭엔,2026-11-27,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/template/custom,1,1
+퍼스트몰,2026-11-27,banner_control_click,control,firstmall-main-banner-pagination,메인 배너,페이지 점,,,desktop,/,9,1
+퍼스트몰,2026-11-27,banner_control_click,control,firstmall-top-banner-close,상단 띠배너,닫기,,,desktop,/,4,4
+퍼스트몰,2026-11-27,banner_click,cta,firstmall-main-banner-cta,메인 배너,배너 클릭,AI 답변에 내 상품을 노출하세요,2,desktop,/,2,2
+퍼스트몰,2026-11-27,banner_click,cta,firstmall-main-banner-cta,메인 배너,배너 클릭,복잡한 쇼핑몰 세팅 끝! 이제 사장님은 판매에만 집중하세요,1,desktop,/,1,1
+퍼스트몰,2026-11-27,banner_click,cta,firstmall-submain-banner-cta,서브메인 배너,배너 클릭,믿고 쓰는 똑똑한 퍼스트몰,1,desktop,/introduce/firstmall/prem,1,1
+퍼스트몰,2026-11-27,banner_click,cta,firstmall-submain-banner-cta,서브메인 배너,배너 클릭,운영중인 쇼핑몰 그대로 쉽고 빠르게 무료 이전,1,desktop,/buildservice/frelocate,1,1
+퍼스트몰,2026-11-27,banner_click,cta,firstmall-submain-banner-cta,서브메인 배너,배너 클릭,원하는대로 필요한 기능만 쏙쏙!,1,mobile,/introduce/firstmall/aren,1,1
+퍼스트몰,2026-11-27,banner_control_click,control,firstmall-top-banner-hide,상단 띠배너,숨기기,,,desktop,/customer/1to1,1,1
+클릭엔,2026-11-28,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/mypage,20,11
+클릭엔,2026-11-28,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/,5,3
+클릭엔,2026-11-28,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/template/homepage,3,3
+클릭엔,2026-11-28,banner_control_click,control,clickn-quick-banner-hide,퀵 배너,숨기기,,,desktop,/mypage,3,3
+클릭엔,2026-11-28,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/intro/design,2,2
+클릭엔,2026-11-28,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/price,2,2
+클릭엔,2026-11-28,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/,2,1
+클릭엔,2026-11-28,banner_click,cta,clickn-main-banner-cta,메인 배너,배너 클릭,전문가가 다 해주는 홈페이지 제작,1,desktop,/,1,1
+클릭엔,2026-11-28,banner_click,cta,clickn-main-banner-cta,메인 배너,배너 클릭,클릭엔을 선택한 고객의 이야기를 확인해보세요,2,desktop,/,1,1
+클릭엔,2026-11-28,banner_click,cta,clickn-quick-banner-cta,퀵 배너,배너 클릭,맞춤형 사이트 제작 서비스,3,desktop,/customer/notice,1,1
+클릭엔,2026-11-28,banner_click,cta,clickn-top-banner-cta,상단 띠배너,배너 클릭,상품명 하나로 상세페이지 완성,2,desktop,/,1,1
+클릭엔,2026-11-28,banner_click,cta,clickn-top-banner-cta,상단 띠배너,배너 클릭,상품명 하나로 상세페이지 완성,2,mobile,/template/shoppingmall,1,1
+클릭엔,2026-11-28,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/case,1,1
+클릭엔,2026-11-28,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/customer/qna,1,1
+클릭엔,2026-11-28,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/event/clickn2026,1,1
+클릭엔,2026-11-28,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/payment/service_completed,1,1
+클릭엔,2026-11-28,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/register,1,1
+클릭엔,2026-11-28,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/template/custom,1,1
+클릭엔,2026-11-28,banner_control_click,control,clickn-quick-banner-hide,퀵 배너,숨기기,,,desktop,/,1,1
+클릭엔,2026-11-28,banner_control_click,control,clickn-quick-banner-hide,퀵 배너,숨기기,,,desktop,/customer/qna,1,1
+클릭엔,2026-11-28,banner_control_click,control,clickn-quick-banner-hide,퀵 배너,숨기기,,,desktop,/event/clickn2026,1,1
+클릭엔,2026-11-28,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,mobile,/,1,1
+클릭엔,2026-11-28,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,mobile,/customer/qna,1,1
+클릭엔,2026-11-28,banner_control_click,control,clickn-top-banner-hide,상단 띠배너,숨기기,,,desktop,/,1,1
+클릭엔,2026-11-28,banner_control_click,control,clickn-top-banner-hide,상단 띠배너,숨기기,,,desktop,/event/clickn2026,1,1
+클릭엔,2026-11-28,banner_control_click,control,clickn-top-banner-hide,상단 띠배너,숨기기,,,desktop,/mypage,1,1
+클릭엔,2026-11-28,banner_control_click,control,clickn-top-banner-hide,상단 띠배너,숨기기,,,desktop,/template/homepage,1,1
+퍼스트몰,2026-11-28,banner_control_click,control,firstmall-top-banner-close,상단 띠배너,닫기,,,desktop,/functions/design/2,1,1
+퍼스트몰,2026-11-28,banner_control_click,control,firstmall-top-banner-hide,상단 띠배너,숨기기,,,desktop,/,1,1
+클릭엔,2026-11-29,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/mypage,21,16
+클릭엔,2026-11-29,banner_control_click,control,clickn-quick-banner-hide,퀵 배너,숨기기,,,desktop,/mypage,6,6
+클릭엔,2026-11-29,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/,3,3
+클릭엔,2026-11-29,banner_click,cta,clickn-top-banner-cta,상단 띠배너,배너 클릭,운영비 월 최대 10만원 할인,1,desktop,/,2,2
+클릭엔,2026-11-29,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/template,2,2
+클릭엔,2026-11-29,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/template/custom,2,2
+클릭엔,2026-11-29,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/,2,2
+클릭엔,2026-11-29,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/mypage,2,2
+클릭엔,2026-11-29,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/template,2,2
+클릭엔,2026-11-29,banner_control_click,control,clickn-top-banner-hide,상단 띠배너,숨기기,,,desktop,/mypage,2,2
+클릭엔,2026-11-29,banner_click,cta,clickn-main-banner-cta,메인 배너,배너 클릭,클릭엔을 선택한 고객의 이야기를 확인해보세요,2,desktop,/,1,1
+클릭엔,2026-11-29,banner_click,cta,clickn-quick-banner-cta,퀵 배너,배너 클릭,네이버 검색광고비 100% 지원,2,desktop,/template/custom,1,1
+클릭엔,2026-11-29,banner_click,cta,clickn-quick-banner-cta,퀵 배너,배너 클릭,맞춤형 사이트 제작 서비스,3,desktop,/,1,1
+클릭엔,2026-11-29,banner_click,cta,clickn-top-banner-cta,상단 띠배너,배너 클릭,상품명 하나로 상세페이지 완성,2,desktop,/template/custom,1,1
+클릭엔,2026-11-29,banner_click,cta,clickn-top-banner-cta,상단 띠배너,배너 클릭,운영비 월 최대 10만원 할인,1,mobile,/template/homepage/external/gabia,1,1
+클릭엔,2026-11-29,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/template/homepage,1,1
+클릭엔,2026-11-29,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/template/homepage/external/gabia,1,1
+클릭엔,2026-11-29,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/template/shoppingmall,1,1
+클릭엔,2026-11-29,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/customer/qna,1,1
+클릭엔,2026-11-29,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/event/clickn2026,1,1
+퍼스트몰,2026-11-29,banner_control_click,control,firstmall-top-banner-close,상단 띠배너,닫기,,,desktop,/,3,1
+퍼스트몰,2026-11-29,banner_click,cta,firstmall-main-banner-cta,메인 배너,배너 클릭,AI 답변에 내 상품을 노출하세요,2,desktop,/,1,1
+퍼스트몰,2026-11-29,banner_click,cta,firstmall-submain-banner-cta,서브메인 배너,배너 클릭,믿고 쓰는 똑똑한 퍼스트몰,1,mobile,/introduce/firstmall/prem,1,1
+가비아커머스,2026-11-30,banner_control_click,control,gabiacns-main-banner-arr-next,메인 배너,다음 화살표,,,desktop,/,9,1
+가비아커머스,2026-11-30,banner_control_click,control,gabiacns-submain-banner-arr-prev,서브메인 배너,이전 화살표,,,desktop,/ads/agency,1,1
+클릭엔,2026-11-30,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/mypage,48,33
+클릭엔,2026-11-30,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/,12,11
+클릭엔,2026-11-30,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/template/custom,8,5
+클릭엔,2026-11-30,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/,8,8
+클릭엔,2026-11-30,banner_control_click,control,clickn-quick-banner-hide,퀵 배너,숨기기,,,desktop,/mypage,7,7
+클릭엔,2026-11-30,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/template/homepage,6,5
+클릭엔,2026-11-30,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/mypage,6,6
+클릭엔,2026-11-30,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/intro/homepage,5,4
+클릭엔,2026-11-30,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/price,5,5
+클릭엔,2026-11-30,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/template,5,5
+클릭엔,2026-11-30,banner_click,cta,clickn-top-banner-cta,상단 띠배너,배너 클릭,운영비 월 최대 10만원 할인,1,desktop,/template,4,4
+클릭엔,2026-11-30,banner_click,cta,clickn-top-banner-cta,상단 띠배너,배너 클릭,상품명 하나로 상세페이지 완성,2,desktop,/template/custom,2,1
+클릭엔,2026-11-30,banner_control_click,control,clickn-main-banner-pagination,메인 배너,페이지 점,,,desktop,/,2,1
+클릭엔,2026-11-30,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/customer/qna,2,2
+클릭엔,2026-11-30,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/payment/service_completed,2,2
+클릭엔,2026-11-30,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/customer/qna,2,1
+클릭엔,2026-11-30,banner_control_click,control,clickn-top-banner-hide,상단 띠배너,숨기기,,,desktop,/,2,2
+클릭엔,2026-11-30,banner_click,cta,clickn-main-banner-cta,메인 배너,배너 클릭,월 5천원으로 시작하는 나만의 앱!,4,desktop,/,1,1
+클릭엔,2026-11-30,banner_click,cta,clickn-main-banner-cta,메인 배너,배너 클릭,전문가가 다 해주는 홈페이지 제작,1,desktop,/,1,1
+클릭엔,2026-11-30,banner_click,cta,clickn-main-banner-cta,메인 배너,배너 클릭,클릭엔을 선택한 고객의 이야기를 확인해보세요,2,desktop,/,1,1
+클릭엔,2026-11-30,banner_click,cta,clickn-quick-banner-cta,퀵 배너,배너 클릭,월 5천원으로 시작하는 나만의 앱!,5,desktop,/mypage,1,1
+클릭엔,2026-11-30,banner_click,cta,clickn-quick-banner-cta,퀵 배너,배너 클릭,월 5천원으로 시작하는 나만의 앱!,5,desktop,/template/homepage,1,1
+클릭엔,2026-11-30,banner_click,cta,clickn-top-banner-cta,상단 띠배너,배너 클릭,상품명 하나로 상세페이지 완성,2,desktop,/mypage,1,1
+클릭엔,2026-11-30,banner_click,cta,clickn-top-banner-cta,상단 띠배너,배너 클릭,운영비 월 최대 10만원 할인,1,desktop,/case,1,1
+클릭엔,2026-11-30,banner_click,cta,clickn-top-banner-cta,상단 띠배너,배너 클릭,운영비 월 최대 10만원 할인,1,desktop,/mypage,1,1
+클릭엔,2026-11-30,banner_click,cta,clickn-top-banner-cta,상단 띠배너,배너 클릭,운영비 월 최대 10만원 할인,1,mobile,/case,1,1
+클릭엔,2026-11-30,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/add/mobile_app,1,1
+클릭엔,2026-11-30,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/customer/notice/view/1490729053,1,1
+클릭엔,2026-11-30,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/customer/notice/view/1988489416,1,1
+클릭엔,2026-11-30,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/customer/qna/174,1,1
+클릭엔,2026-11-30,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/intro/shopping,1,1
+클릭엔,2026-11-30,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/register,1,1
+클릭엔,2026-11-30,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/template/shoppingmall,1,1
+클릭엔,2026-11-30,banner_control_click,control,clickn-quick-banner-hide,퀵 배너,숨기기,,,desktop,/,1,1
+클릭엔,2026-11-30,banner_control_click,control,clickn-quick-banner-hide,퀵 배너,숨기기,,,desktop,/customer/qna/174,1,1
+클릭엔,2026-11-30,banner_control_click,control,clickn-quick-banner-hide,퀵 배너,숨기기,,,desktop,/intro/homepage,1,1
+클릭엔,2026-11-30,banner_control_click,control,clickn-quick-banner-hide,퀵 배너,숨기기,,,desktop,/price,1,1
+클릭엔,2026-11-30,banner_control_click,control,clickn-quick-banner-hide,퀵 배너,숨기기,,,desktop,/template/custom,1,1
+클릭엔,2026-11-30,banner_control_click,control,clickn-quick-banner-pagination,퀵 배너,페이지 점,,,desktop,/template/custom,1,1
+클릭엔,2026-11-30,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/additional,1,1
+클릭엔,2026-11-30,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/case,1,1
+클릭엔,2026-11-30,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/customer/notice/view/1490729053,1,1
+클릭엔,2026-11-30,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/intro/setting,1,1
+클릭엔,2026-11-30,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/intro/shopping,1,1
+클릭엔,2026-11-30,banner_control_click,control,clickn-top-banner-close,상단 띠배너,닫기,,,desktop,/template/custom,1,1
+클릭엔,2026-11-30,banner_control_click,control,clickn-top-banner-hide,상단 띠배너,숨기기,,,desktop,/intro/member,1,1
+퍼스트몰,2026-11-30,banner_control_click,control,firstmall-top-banner-close,상단 띠배너,닫기,,,desktop,/,6,5
+퍼스트몰,2026-11-30,banner_click,cta,firstmall-main-banner-cta,메인 배너,배너 클릭,복잡한 쇼핑몰 세팅 끝! 이제 사장님은 판매에만 집중하세요,1,desktop,/,3,1
+퍼스트몰,2026-11-30,banner_control_click,control,firstmall-top-banner-arr-next,상단 띠배너,다음 화살표,,,desktop,/customer/notice,3,1
+퍼스트몰,2026-11-30,banner_control_click,control,firstmall-top-banner-arr-next,상단 띠배너,다음 화살표,,,desktop,/addservice/pg_internal,2,1
+퍼스트몰,2026-11-30,banner_control_click,control,firstmall-top-banner-hide,상단 띠배너,숨기기,,,desktop,/,2,2
+퍼스트몰,2026-11-30,banner_click,cta,firstmall-main-banner-cta,메인 배너,배너 클릭,AI 답변에 내 상품을 노출하세요,2,desktop,/,1,1
+퍼스트몰,2026-11-30,banner_click,cta,firstmall-submain-banner-cta,서브메인 배너,배너 클릭,원하는대로 필요한 기능만 쏙쏙!,1,desktop,/introduce/firstmall/aren,1,1
+퍼스트몰,2026-11-30,banner_click,cta,firstmall-top-banner-cta,상단 띠배너,배너 클릭,"카드결제 오픈, 로켓처럼 빠르게.",2,desktop,/addservice/pg_internal,1,1
+퍼스트몰,2026-11-30,banner_click,cta,firstmall-top-banner-cta,상단 띠배너,배너 클릭,"택배비 한 건부터 2,800원~",5,desktop,/introduce/firstmall/skin,1,1
+퍼스트몰,2026-11-30,banner_control_click,control,firstmall-top-banner-close,상단 띠배너,닫기,,,desktop,/customer/1to1,1,1
+퍼스트몰,2026-11-30,banner_control_click,control,firstmall-top-banner-hide,상단 띠배너,숨기기,,,desktop,/addservice/pg_internal,1,1
