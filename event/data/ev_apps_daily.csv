@@ -1,5 +1,5 @@
 event_id,date,total,new,renew
-startup,2026-11-16,1,1,0
+startup,2026-11-16,1899-12-31,1899-12-31,1899-12-30
 startup,2026-11-17,15,13,2
 startup,2026-11-18,14,13,1
 startup,2026-11-19,3,3,0
