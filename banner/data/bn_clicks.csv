@@ -514,3 +514,39 @@ site,date,event,kind,click_class,location,action,title,position,device,page,clic
 클릭엔,2026-12-06,banner_control_click,control,clickn-quick-banner-hide,퀵 배너,숨기기,,,desktop,/,1,1
 퍼스트몰,2026-12-06,banner_click,cta,firstmall-submain-banner-cta,서브메인 배너,배너 클릭,믿고 쓰는 똑똑한 퍼스트몰,1,desktop,/introduce/firstmall/prem,1,1
 퍼스트몰,2026-12-06,banner_control_click,control,firstmall-top-banner-close,상단 띠배너,닫기,,,desktop,/,1,1
+가비아커머스,2026-12-07,banner_click,cta,gabiacns-main-banner-cta,메인 배너,배너 클릭,PHP 보안 취약점 홈페이지 대응 지원,1,desktop,/,1,1
+가비아커머스,2026-12-07,banner_control_click,control,gabiacns-main-banner-arr-prev,메인 배너,이전 화살표,,,desktop,/,1,1
+클릭엔,2026-12-07,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/mypage,62,46
+클릭엔,2026-12-07,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/,14,12
+클릭엔,2026-12-07,banner_control_click,control,clickn-quick-banner-hide,퀵 배너,숨기기,,,desktop,/mypage,12,11
+클릭엔,2026-12-07,banner_click,cta,clickn-main-banner-cta,메인 배너,배너 클릭,클릭엔을 선택한 고객의 이야기를 확인해보세요,1,desktop,/,7,7
+클릭엔,2026-12-07,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/event/clickn2026,5,4
+클릭엔,2026-12-07,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/template,4,4
+클릭엔,2026-12-07,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/intro/homepage,3,3
+클릭엔,2026-12-07,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/price,3,3
+클릭엔,2026-12-07,banner_click,cta,clickn-main-banner-cta,메인 배너,배너 클릭,AI 어시스트로 더 빠르고 스마트하게,2,desktop,/,2,2
+클릭엔,2026-12-07,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/payment/service_completed,2,1
+클릭엔,2026-12-07,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/register,2,2
+클릭엔,2026-12-07,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/template/homepage,2,2
+클릭엔,2026-12-07,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/template/homepage/external/gabia,2,2
+클릭엔,2026-12-07,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/template/shoppingmall,2,2
+클릭엔,2026-12-07,banner_click,cta,clickn-main-banner-cta,메인 배너,배너 클릭,월 5천원으로 시작하는 나만의 앱!,3,desktop,/,1,1
+클릭엔,2026-12-07,banner_click,cta,clickn-main-banner-cta,메인 배너,배너 클릭,클릭엔을 선택한 고객의 이야기를 확인해보세요,1,mobile,/,1,1
+클릭엔,2026-12-07,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/additional,1,1
+클릭엔,2026-12-07,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/customer/qna,1,1
+클릭엔,2026-12-07,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/intro/setting,1,1
+클릭엔,2026-12-07,banner_control_click,control,clickn-quick-banner-close,퀵 배너,닫기,,,desktop,/intro/shopping,1,1
+클릭엔,2026-12-07,banner_control_click,control,clickn-quick-banner-hide,퀵 배너,숨기기,,,desktop,/,1,1
+클릭엔,2026-12-07,banner_control_click,control,clickn-quick-banner-hide,퀵 배너,숨기기,,,desktop,/register,1,1
+클릭엔,2026-12-07,banner_control_click,control,clickn-quick-banner-hide,퀵 배너,숨기기,,,desktop,/template/homepage/external/gabia,1,1
+퍼스트몰,2026-12-07,banner_click,cta,firstmall-submain-banner-cta,서브메인 배너,배너 클릭,믿고 쓰는 똑똑한 퍼스트몰,1,desktop,/introduce/firstmall/prem,6,4
+퍼스트몰,2026-12-07,banner_control_click,control,firstmall-main-banner-pagination,메인 배너,페이지 점,,,desktop,/,5,1
+퍼스트몰,2026-12-07,banner_click,cta,firstmall-main-banner-cta,메인 배너,배너 클릭,"공공 및 민간 기관, 대형 쇼핑몰 니즈를 반영한 맞춤 제작",5,desktop,/,2,1
+퍼스트몰,2026-12-07,banner_click,cta,firstmall-main-banner-cta,메인 배너,배너 클릭,퍼스트몰이 처음이라면 퍼드림 서비스와 함께하세요,4,desktop,/,2,2
+퍼스트몰,2026-12-07,banner_click,cta,firstmall-submain-banner-cta,서브메인 배너,배너 클릭,원하는대로 필요한 기능만 쏙쏙!,1,desktop,/introduce/firstmall/aren,2,2
+퍼스트몰,2026-12-07,banner_control_click,control,firstmall-top-banner-hide,상단 띠배너,숨기기,,,desktop,/,2,1
+퍼스트몰,2026-12-07,banner_click,cta,firstmall-main-banner-cta,메인 배너,배너 클릭,당신의 비즈니스에 딱 맞춘 쇼핑몰 가비아 퍼스트몰 독립 쇼핑몰,3,desktop,/,1,1
+퍼스트몰,2026-12-07,banner_click,cta,firstmall-main-banner-cta,메인 배너,배너 클릭,복잡한 쇼핑몰 세팅 끝! 이제 사장님은 판매에만 집중하세요,1,desktop,/,1,1
+퍼스트몰,2026-12-07,banner_click,cta,firstmall-top-banner-cta,상단 띠배너,배너 클릭,가비아 쇼핑몰로 환승하세요.,3,desktop,/,1,1
+퍼스트몰,2026-12-07,banner_control_click,control,firstmall-top-banner-close,상단 띠배너,닫기,,,desktop,/,1,1
+퍼스트몰,2026-12-07,banner_control_click,control,firstmall-top-banner-viewall,상단 띠배너,전체보기,,,desktop,/,1,1
