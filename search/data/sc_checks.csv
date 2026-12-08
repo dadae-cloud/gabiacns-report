@@ -2,14 +2,14 @@ site,no,level,item,target,action
 gabiacns,1,오류,www 사이트맵 오류 5건,https://www.gabiacns.com/sitemap.xml,"오류 5건을 확인하고 고친 뒤 다시 제출하세요(제출 70개, 색인 0개로 표시)."
 gabiacns,2,경고,company 사이트맵 경고 3건,https://company.gabiacns.com/sitemap.xml,경고 3건 내용을 확인하세요(2023-05 제출 후 갱신 없음).
 gabiacns,3,정리,사이트맵을 30일 넘게 안 읽음,"www(2026-06-06), customer(2025-11-21) sitemap.xml",마지막으로 읽힌 지 오래됐어요. 주소가 살아 있는지 확인하고 다시 제출하세요.
-gabiacns,4,경고,QA·내부 호스트가 검색에 노출,qawww4(노출 151) · qawww(6) · qaaccounts(1) · gcapi(3) .gabiacns.com,noindex나 접근 제한을 걸고 서치콘솔에서 삭제 요청하세요.
-gabiacns,5,정리,www 없는 주소 노출,"gabiacns.com (노출 1,312, 클릭 16)",www.gabiacns.com으로 301 리디렉션과 canonical을 맞추세요.
-gabiacns,6,권장,사이트맵 없는 서브도메인,"homepage.gabiacns.com (노출 185, 클릭 10)",사이트맵을 만들어 제출하세요.
-gabiacns,7,권장,로그인 페이지 노출,accounts.gabiacns.com (노출 75),검색에 필요 없다면 noindex를 검토하세요.
-firstmall,1,정리,firstmall.kr와 www 노출 분산,"firstmall.kr 노출 12,200 · www.firstmall.kr 9,283",한 주소로 301과 canonical을 통일하세요. 이번 기간 메인 클릭이 www 쪽으로 옮겨가고 있어요.
+gabiacns,4,경고,QA·내부 호스트가 검색에 노출,qawww4(노출 163) · qawww(6) · qaaccounts(1) · gcapi(3) .gabiacns.com,noindex나 접근 제한을 걸고 서치콘솔에서 삭제 요청하세요.
+gabiacns,5,정리,www 없는 주소 노출,"gabiacns.com (노출 1,220, 클릭 13)",www.gabiacns.com으로 301 리디렉션과 canonical을 맞추세요.
+gabiacns,6,권장,사이트맵 없는 서브도메인,"homepage.gabiacns.com (노출 193, 클릭 10)",사이트맵을 만들어 제출하세요.
+gabiacns,7,권장,로그인 페이지 노출,accounts.gabiacns.com (노출 80),검색에 필요 없다면 noindex를 검토하세요.
+firstmall,1,정리,firstmall.kr와 www 노출 분산,"firstmall.kr 노출 12,480 · www.firstmall.kr 9,386",한 주소로 301과 canonical을 통일하세요. 이번 기간 메인 클릭이 www 쪽으로 옮겨가고 있어요.
 firstmall,2,권장,고객사 쇼핑몰이 같은 속성에 섞임,sc-domain:firstmall.kr,대시보드는 firstmall.kr·www만 걸러 보여줘요. 서치콘솔 화면 수치와 다를 수 있어요.
 firstmall,3,권장,사이트맵 상태 확인,서치콘솔 > Sitemaps,연결 도구로는 사이트맵을 읽을 수 없어요. 화면에서 직접 확인하세요.
 clickn,1,정리,끝 / 중복 주소,"/ai_editor/ · /price/ · /template/ · /add/mobile_app/ · /additional/ · /ai_assist/ (6개, 노출 52)",끝 / 없는 주소로 301과 canonical을 맞추세요.
-clickn,2,정리,UTM·파라미터 붙은 주소 노출,"customer/event/8454270(utm, 노출 285) 외 2개",파라미터 없는 주소로 canonical을 지정하세요.
-clickn,3,정리,종료 이벤트 페이지 노출,event/2023/naverpay · event/clickn202604 · customer/event/last 등,종료된 이벤트는 noindex나 진행 중 페이지로 리디렉션하세요.
+clickn,2,정리,UTM·파라미터 붙은 주소 노출,"customer/event/8454270(utm, 노출 287) 외 2개 (합계 노출 299)",파라미터 없는 주소로 canonical을 지정하세요.
+clickn,3,정리,종료 이벤트 페이지 노출,event/2023/naverpay · event/clickn202604 · customer/event/last 등 5개 (노출 45),종료된 이벤트는 noindex나 진행 중 페이지로 리디렉션하세요.
 clickn,4,권장,사이트맵 상태 확인,서치콘솔 > Sitemaps,연결 도구로는 사이트맵을 읽을 수 없어요. 화면에서 직접 확인하세요.

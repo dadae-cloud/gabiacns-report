@@ -63,10 +63,13 @@ startup,2026-11-25,user_engagement,13,10
 startup,2026-11-21,first_visit,12,12
 startup,2026-11-27,first_visit,12,12
 startup,2026-11-27,user_engagement,12,10
+startup,2026-12-07,naver_oquery,12,7
+startup,2026-12-07,page_view,12,7
 startup,2026-11-20,first_visit,11,11
 startup,2026-11-21,scroll,11,11
 startup,2026-11-21,user_engagement,11,10
 startup,2026-11-22,user_engagement,11,8
+startup,2026-12-07,scroll,11,7
 startup,2026-11-22,first_visit,10,10
 startup,2026-11-29,naver_oquery,10,7
 startup,2026-11-29,page_view,10,7
@@ -77,6 +80,7 @@ startup,2026-11-29,scroll,9,6
 startup,2026-11-29,session_start,9,7
 startup,2026-11-28,session_start,8,7
 startup,2026-12-04,scroll,8,4
+startup,2026-12-07,user_engagement,8,5
 startup,2026-11-22,scroll,7,6
 startup,2026-11-28,naver_oquery,7,7
 startup,2026-11-28,page_view,7,7
@@ -87,6 +91,7 @@ startup,2026-11-28,first_visit,6,6
 startup,2026-11-28,scroll,6,6
 startup,2026-11-28,user_engagement,6,6
 startup,2026-11-29,first_visit,6,6
+startup,2026-12-07,session_start,6,5
 startup,2026-11-26,apply_click,5,5
 startup,2026-11-29,user_engagement,5,3
 startup,2026-12-04,first_visit,5,5
@@ -94,6 +99,7 @@ startup,2026-11-24,apply_click,4,4
 startup,2026-11-25,apply_click,3,3
 startup,2026-12-02,naver_oquery,3,2
 startup,2026-12-02,page_view,3,2
+startup,2026-12-07,first_visit,3,3
 startup,2026-11-28,apply_click,2,2
 startup,2026-11-29,apply_click,2,2
 startup,2026-12-02,scroll,2,2
@@ -116,6 +122,7 @@ startup,2026-12-06,naver_oquery,1,1
 startup,2026-12-06,page_view,1,1
 startup,2026-12-06,scroll,1,1
 startup,2026-12-06,user_engagement,1,1
+startup,2026-12-07,apply_click,1,1
 skinopen,2026-11-02,page_view,66,15
 skinopen,2026-11-02,user_engagement,52,12
 skinopen,2026-11-10,page_view,38,26
@@ -221,6 +228,9 @@ skinopen,2026-12-04,session_start,1,1
 skinopen,2026-12-04,user_engagement,1,1
 skinopen,2026-12-05,page_view,1,1
 skinopen,2026-12-05,user_engagement,1,1
+skinopen,2026-12-07,page_view,1,1
+skinopen,2026-12-07,scroll,1,1
+skinopen,2026-12-07,user_engagement,1,1
 php,2026-10-29,page_view,123,114
 php,2026-10-29,naver_oquery,121,112
 php,2026-10-29,session_start,99,95
@@ -339,6 +349,9 @@ php,2026-11-19,page_view,13,13
 php,2026-11-20,page_view,13,13
 php,2026-11-20,session_start,13,12
 php,2026-11-25,session_start,13,11
+php,2026-12-07,naver_oquery,13,13
+php,2026-12-07,page_view,13,13
+php,2026-12-07,session_start,13,12
 php,2026-10-23,user_engagement,12,11
 php,2026-10-24,user_engagement,12,8
 php,2026-10-28,user_engagement,12,12
@@ -351,6 +364,7 @@ php,2026-11-19,first_visit,11,11
 php,2026-11-27,page_view,11,10
 php,2026-11-27,session_start,11,10
 php,2026-12-02,session_start,11,9
+php,2026-12-07,first_visit,11,11
 php,2026-10-24,scroll,10,9
 php,2026-11-08,session_start,10,10
 php,2026-11-17,scroll,10,9
@@ -416,6 +430,7 @@ php,2026-12-01,naver_oquery,6,6
 php,2026-12-01,page_view,6,6
 php,2026-12-02,scroll,6,6
 php,2026-12-03,user_engagement,6,5
+php,2026-12-07,user_engagement,6,6
 php,2026-11-01,first_visit,5,5
 php,2026-11-01,naver_oquery,5,5
 php,2026-11-01,page_view,5,5
@@ -431,6 +446,7 @@ php,2026-11-30,first_visit,5,5
 php,2026-12-04,first_visit,5,5
 php,2026-12-04,page_view,5,5
 php,2026-12-04,session_start,5,5
+php,2026-12-07,scroll,5,5
 php,2026-10-31,scroll,4,4
 php,2026-10-31,user_engagement,4,4
 php,2026-11-07,user_engagement,4,4
@@ -497,6 +513,7 @@ php,2026-12-05,scroll,1,1
 php,2026-12-05,user_engagement,1,1
 php,2026-12-06,scroll,1,1
 php,2026-12-06,user_engagement,1,1
+php,2026-12-07,click,1,1
 hanjin,2026-11-30,scroll,45,43
 hanjin,2026-11-30,naver_oquery,44,43
 hanjin,2026-11-30,page_view,44,43
@@ -527,17 +544,23 @@ hanjin,2026-12-03,naver_oquery,6,6
 hanjin,2026-12-03,page_view,6,6
 hanjin,2026-12-03,scroll,6,6
 hanjin,2026-12-03,session_start,6,6
+hanjin,2026-12-07,session_start,6,4
 hanjin,2026-11-26,naver_oquery,4,4
 hanjin,2026-11-26,page_view,4,4
 hanjin,2026-11-26,session_start,4,4
 hanjin,2026-12-03,first_visit,4,4
 hanjin,2026-12-03,user_engagement,4,4
 hanjin,2026-12-04,click,4,4
+hanjin,2026-12-07,first_visit,4,4
+hanjin,2026-12-07,naver_oquery,4,4
+hanjin,2026-12-07,page_view,4,4
+hanjin,2026-12-07,scroll,4,4
 hanjin,2026-11-26,first_visit,3,3
 hanjin,2026-11-26,scroll,3,3
 hanjin,2026-11-29,session_start,3,2
 hanjin,2026-12-04,user_engagement,3,3
 hanjin,2026-12-06,page_view,3,3
+hanjin,2026-12-07,user_engagement,3,3
 hanjin,2026-11-27,click,2,2
 hanjin,2026-11-27,first_visit,2,2
 hanjin,2026-11-27,naver_oquery,2,2
@@ -562,3 +585,10 @@ hanjin,2026-11-16,session_start,1,1
 hanjin,2026-11-16,user_engagement,1,1
 hanjin,2026-11-29,click,1,1
 hanjin,2026-12-06,first_visit,1,1
+hanjin,2026-12-07,click,1,1
+hanjin,2026-12-08,click,1,1
+hanjin,2026-12-08,first_visit,1,1
+hanjin,2026-12-08,naver_oquery,1,1
+hanjin,2026-12-08,page_view,1,1
+hanjin,2026-12-08,scroll,1,1
+hanjin,2026-12-08,session_start,1,1

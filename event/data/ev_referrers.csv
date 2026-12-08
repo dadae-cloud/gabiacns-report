@@ -81,6 +81,9 @@ startup,2026-12-04,blog.naver.com,블로그·SNS,desktop,3,3
 startup,2026-12-04,(없음: 직접·이메일·앱 내 브라우저),직접·알 수 없음,mobile,2,1
 startup,2026-12-05,(없음: 직접·이메일·앱 내 브라우저),직접·알 수 없음,desktop,1,1
 startup,2026-12-06,search.naver.com,검색,desktop,1,1
+startup,2026-12-07,(없음: 직접·이메일·앱 내 브라우저),직접·알 수 없음,mobile,8,4
+startup,2026-12-07,(없음: 직접·이메일·앱 내 브라우저),직접·알 수 없음,desktop,2,2
+startup,2026-12-07,m.search.naver.com,검색,mobile,2,1
 skinopen,2026-11-02,(없음: 직접·이메일·앱 내 브라우저),직접·알 수 없음,desktop,29,5
 skinopen,2026-11-02,www.firstmall.kr,자사 사이트,desktop,14,7
 skinopen,2026-11-02,www.esellers.co.kr,자사 사이트,desktop,5,3
@@ -159,6 +162,7 @@ skinopen,2026-12-03,www.firstmall.kr,자사 사이트,desktop,1,1
 skinopen,2026-12-03,www.gabiacns.com,자사 사이트,mobile,1,1
 skinopen,2026-12-04,www.gabiacns.com,자사 사이트,desktop,1,1
 skinopen,2026-12-05,www.firstmall.kr,자사 사이트,desktop,1,1
+skinopen,2026-12-07,www.firstmall.kr,자사 사이트,desktop,1,1
 php,2026-10-23,(없음: 직접·이메일·앱 내 브라우저),직접·알 수 없음,desktop,11,11
 php,2026-10-23,search.naver.com,검색,desktop,7,6
 php,2026-10-23,m.search.naver.com,검색,mobile,6,6
@@ -407,6 +411,12 @@ php,2026-12-05,(없음: 직접·이메일·앱 내 브라우저),직접·알 수
 php,2026-12-05,m.search.naver.com,검색,mobile,1,1
 php,2026-12-06,(없음: 직접·이메일·앱 내 브라우저),직접·알 수 없음,desktop,1,1
 php,2026-12-06,m.search.naver.com,검색,mobile,1,1
+php,2026-12-07,(없음: 직접·이메일·앱 내 브라우저),직접·알 수 없음,desktop,5,5
+php,2026-12-07,search.naver.com,검색,desktop,3,3
+php,2026-12-07,www.google.com,검색,desktop,2,2
+php,2026-12-07,ad.search.naver.com,검색,desktop,1,1
+php,2026-12-07,freehome.gabia.com,자사 사이트,desktop,1,1
+php,2026-12-07,www.gabiacns.com,자사 사이트,desktop,1,1
 hanjin,2026-11-16,(없음: 직접·이메일·앱 내 브라우저),직접·알 수 없음,desktop,1,1
 hanjin,2026-11-26,(없음: 직접·이메일·앱 내 브라우저),직접·알 수 없음,mobile,1,1
 hanjin,2026-11-26,m.blog.naver.com,블로그·SNS,mobile,1,1
@@ -443,3 +453,5 @@ hanjin,2026-12-04,www.google.com,검색,desktop,1,1
 hanjin,2026-12-06,(없음: 직접·이메일·앱 내 브라우저),직접·알 수 없음,desktop,1,1
 hanjin,2026-12-06,customer.gabiacns.com,자사 사이트,mobile,1,1
 hanjin,2026-12-06,m.search.naver.com,검색,mobile,1,1
+hanjin,2026-12-07,blog.naver.com,블로그·SNS,desktop,4,4
+hanjin,2026-12-08,m.blog.naver.com,블로그·SNS,mobile,1,1
