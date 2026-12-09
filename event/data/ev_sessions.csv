@@ -34,7 +34,11 @@ hanjin,2026-12-04,UTM 캠페인,유튜브 쇼츠,youtube,channel_shorts,hanjin,d
 hanjin,2026-12-06,UTM 캠페인,클릭엔 솔루션 대시보드,clickn,solution_dashboard,hanjin,desktop,1,1,0,1,14,1
 hanjin,2026-12-06,검색,네이버·다음 검색,m.search.naver.com,referral,(referral),mobile,1,1,1,1,15,1
 hanjin,2026-12-07,UTM 캠페인,네이버 블로그,naver,blog_post,hanjin,desktop,4,4,4,2,34,5
-hanjin,2026-12-08,UTM 캠페인,네이버 블로그,naver,blog_post,hanjin,mobile,1,1,1,1,0,1
+hanjin,2026-12-08,UTM 캠페인,네이버 블로그,naver,blog_post,hanjin,desktop,5,5,4,2,34,6
+hanjin,2026-12-08,UTM 캠페인,네이버 블로그,naver,blog_post,hanjin,mobile,2,1,1,1,0,2
+hanjin,2026-12-08,직접,직접 유입,(direct),(none),(direct),desktop,1,1,0,1,74,1
+hanjin,2026-12-08,UTM 캠페인,이셀러스 상단 배너,esellers,site_topbanner,hanjin,desktop,1,1,1,0,0,1
+hanjin,2026-12-09,UTM 캠페인,네이버 블로그,naver,blog_post,hanjin,mobile,1,1,1,0,0,1
 php,2026-10-23,직접,직접 유입,(direct),(none),(direct),desktop,11,11,11,0,0,11
 php,2026-10-23,UTM 캠페인,네이버 검색광고,naver,php_cpc,2610,mobile,7,7,7,4,170,7
 php,2026-10-23,UTM 캠페인,네이버 검색광고,naver,php_cpc,2610,desktop,6,6,6,6,409,11
@@ -272,6 +276,9 @@ php,2026-12-07,UTM 캠페인,네이버 검색광고,naver,php_cpc,2610,desktop,4
 php,2026-12-07,검색,구글 검색,google,organic,(organic),desktop,2,2,2,1,21,2
 php,2026-12-07,UTM 캠페인,가비아 프리홈 메인 배너,freehome,main_banner,phpupgrade,desktop,1,1,0,0,0,1
 php,2026-12-07,UTM 캠페인,가비아 GNB 배너,gabia,gnb_banner,phpupgrade,desktop,1,1,1,1,4,2
+php,2026-12-08,UTM 캠페인,가비아 프리홈 메인 배너,freehome,main_banner,phpupgrade,desktop,2,2,2,2,95,6
+php,2026-12-08,직접,직접 유입,(direct),(none),(direct),desktop,1,1,1,0,0,1
+php,2026-12-08,UTM 캠페인,가비아 프리홈 메인 배너,freehome,main_banner,phpupgrade,tablet,1,1,1,1,3,2
 skinopen,2026-11-02,UTM 캠페인,퍼스트몰 솔루션 대시보드,firstmall,solution_dashboard,review,desktop,2,1,0,2,145,16
 skinopen,2026-11-02,UTM 캠페인,네이버 블로그,naver,blog_post,2611skin,desktop,2,2,2,2,125,3
 skinopen,2026-11-02,직접,직접 유입,(direct),(none),(direct),desktop,1,1,0,0,0,1
@@ -309,6 +316,7 @@ skinopen,2026-11-23,기타 추천,가비아 사이트,neoems.gabia.com,referral,
 skinopen,2026-12-01,기타 추천,가비아CNS 사이트,gabiacns.com,referral,(referral),desktop,1,1,0,1,11,1
 skinopen,2026-12-03,UTM 캠페인,가비아CNS 메인 배너,gabiacns,site_mainbanner,2611skin,mobile,1,1,1,0,0,1
 skinopen,2026-12-04,UTM 캠페인,가비아CNS 메인 배너,gabiacns,site_mainbanner,2611skin,desktop,1,1,1,1,5,1
+skinopen,2026-12-09,UTM 캠페인,가비아CNS 메인 배너,gabiacns,site_mainbanner,2611skin,desktop,1,1,0,1,169,3
 startup,2026-11-17,직접,직접 유입,(direct),(none),(direct),desktop,94,94,94,30,1869,100
 startup,2026-11-17,UTM 캠페인,카카오 채널 메시지,kakao,channel_message,2027startup,mobile,75,71,68,29,728,81
 startup,2026-11-17,UTM 캠페인,카카오 채널 메시지,kakao,channel_message,2027startup,desktop,13,13,13,11,481,15
@@ -413,6 +421,10 @@ startup,2026-12-04,직접,직접 유입,(direct),(none),(direct),mobile,2,1,1,0,
 startup,2026-12-04,검색,네이버·다음 검색,m.search.naver.com,referral,(referral),mobile,2,2,2,2,237,12
 startup,2026-12-04,UTM 캠페인,네이버 블로그,naver,blog_post,2027startup,desktop,2,2,2,2,619,6
 startup,2026-12-06,검색,네이버 검색,naver,organic,(organic),desktop,1,1,1,0,0,1
-startup,2026-12-07,직접,직접 유입,(direct),(none),(direct),mobile,4,2,2,1,118,6
+startup,2026-12-07,직접,직접 유입,(direct),(none),(direct),mobile,4,3,2,1,118,6
 startup,2026-12-07,UTM 캠페인,카카오 채널 메시지,kakao,channel_message,2027startup,mobile,1,0,0,0,0,1
 startup,2026-12-07,검색,네이버·다음 검색,m.search.naver.com,referral,(referral),mobile,1,1,1,1,45,2
+startup,2026-12-08,직접,직접 유입,(direct),(none),(direct),mobile,7,5,4,2,92,7
+startup,2026-12-08,UTM 캠페인,네이버 블로그,naver,blog_post,2027startup,desktop,1,1,1,1,1320,1
+startup,2026-12-08,검색,네이버 검색,naver,organic,(organic),desktop,1,1,0,0,0,1
+startup,2026-12-09,직접,직접 유입,(direct),(none),(direct),mobile,1,1,1,1,133,1
