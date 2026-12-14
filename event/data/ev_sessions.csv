@@ -41,6 +41,19 @@ hanjin,2026-12-08,UTM 캠페인,이셀러스 상단 배너,esellers,site_topbann
 hanjin,2026-12-09,UTM 캠페인,네이버 블로그,naver,blog_post,hanjin,desktop,4,4,3,4,139,4
 hanjin,2026-12-09,UTM 캠페인,퍼스트몰 상단 배너,firstmall,site_topbanner,hanjin,desktop,1,1,1,1,30,1
 hanjin,2026-12-09,UTM 캠페인,네이버 블로그,naver,blog_post,hanjin,mobile,1,1,1,0,0,1
+hanjin,2026-12-10,UTM 캠페인,네이버 블로그,naver,blog_post,hanjin,desktop,2,2,2,1,14,2
+hanjin,2026-12-10,UTM 캠페인,이셀러스 메인 배너,esellers,site_mainbanner,hanjin,mobile,1,1,1,1,5,2
+hanjin,2026-12-10,UTM 캠페인,이셀러스 상단 배너,esellers,site_topbanner,hanjin,desktop,1,1,1,0,1,1
+hanjin,2026-12-10,UTM 캠페인,이셀러스 상단 배너,esellers,site_topbanner,hanjin,mobile,1,1,1,0,0,1
+hanjin,2026-12-10,UTM 캠페인,네이버 블로그,naver,blog_post,hanjin,mobile,1,1,1,0,2,1
+hanjin,2026-12-11,UTM 캠페인,카카오 채널 메시지,kakao,channel_message,hanjin,mobile,3,1,0,2,0,5
+hanjin,2026-12-11,UTM 캠페인,네이버 블로그,naver,blog_post,hanjin,desktop,3,3,2,3,140,3
+hanjin,2026-12-11,UTM 캠페인,이셀러스 상단 배너,esellers,site_topbanner,hanjin,desktop,1,1,1,0,0,1
+hanjin,2026-12-12,UTM 캠페인,네이버 블로그,naver,blog_post,hanjin,mobile,1,1,1,1,0,1
+hanjin,2026-12-13,UTM 캠페인,카카오 채널 메시지,kakao,channel_message,hanjin,mobile,1,1,1,0,0,1
+hanjin,2026-12-13,UTM 캠페인,네이버 블로그,naver,blog_post,hanjin,desktop,1,1,1,1,13,1
+hanjin,2026-12-13,UTM 캠페인,네이버 블로그,naver,blog_post,hanjin,mobile,1,1,1,1,4,1
+hanjin,2026-12-14,UTM 캠페인,클릭엔 솔루션 대시보드,clickn,solution_dashboard,hanjin,desktop,2,2,1,1,102,2
 php,2026-10-23,직접,직접 유입,(direct),(none),(direct),desktop,11,11,11,0,0,11
 php,2026-10-23,UTM 캠페인,네이버 검색광고,naver,php_cpc,2610,mobile,7,7,7,4,170,7
 php,2026-10-23,UTM 캠페인,네이버 검색광고,naver,php_cpc,2610,desktop,6,6,6,6,409,11
@@ -285,7 +298,15 @@ php,2026-12-09,직접,직접 유입,(direct),(none),(direct),desktop,2,2,2,0,0,2
 php,2026-12-09,UTM 캠페인,가비아 프리홈 메인 배너,freehome,main_banner,phpupgrade,desktop,1,1,1,0,0,1
 php,2026-12-09,UTM 캠페인,가비아 GNB 배너,gabia,gnb_banner,phpupgrade,desktop,1,1,1,1,37,1
 php,2026-12-09,UTM 캠페인,네이버 검색광고,naver,php_cpc,2610,desktop,1,1,1,0,0,1
+php,2026-12-10,직접,직접 유입,(direct),(none),(direct),desktop,2,2,2,0,0,2
 php,2026-12-10,UTM 캠페인,가비아 GNB 배너,gabia,gnb_banner,phpupgrade,desktop,1,1,1,1,53,1
+php,2026-12-10,UTM 캠페인,네이버 검색광고,naver,php_cpc,2610,desktop,1,1,1,1,7,1
+php,2026-12-11,직접,직접 유입,(direct),(none),(direct),desktop,2,2,2,0,0,2
+php,2026-12-11,UTM 캠페인,가비아 프리홈 메인 배너,freehome,main_banner,phpupgrade,mobile,1,1,0,0,0,1
+php,2026-12-11,UTM 캠페인,네이버 검색광고,naver,php_cpc,2610,desktop,1,1,1,1,43,7
+php,2026-12-12,직접,직접 유입,(direct),(none),(direct),desktop,1,1,1,0,0,1
+php,2026-12-13,직접,직접 유입,(direct),(none),(direct),desktop,1,1,1,0,0,1
+php,2026-12-13,UTM 캠페인,네이버 검색광고,naver,php_cpc,2610,mobile,1,1,1,1,15,1
 skinopen,2026-11-02,UTM 캠페인,퍼스트몰 솔루션 대시보드,firstmall,solution_dashboard,review,desktop,2,1,0,2,145,16
 skinopen,2026-11-02,UTM 캠페인,네이버 블로그,naver,blog_post,2611skin,desktop,2,2,2,2,125,3
 skinopen,2026-11-02,직접,직접 유입,(direct),(none),(direct),desktop,1,1,0,0,0,1
@@ -441,5 +462,7 @@ startup,2026-12-09,기타 추천,blog.naver.com (추천),blog.naver.com,referral
 startup,2026-12-09,UTM 캠페인,가비아 메인 배너,gabia,main_banner,2027startup,desktop,1,1,1,1,42,1
 startup,2026-12-09,검색,네이버·다음 검색,m.search.naver.com,referral,(referral),mobile,1,1,1,1,176,5
 startup,2026-12-09,검색,네이버 검색,naver,organic,(organic),desktop,1,0,0,0,0,1
-startup,2026-12-10,직접,직접 유입,(direct),(none),(direct),mobile,2,1,1,1,0,2
+startup,2026-12-10,직접,직접 유입,(direct),(none),(direct),mobile,5,3,3,3,0,5
 startup,2026-12-10,검색,네이버·다음 검색,m.search.naver.com,referral,(referral),mobile,1,1,0,1,160,1
+startup,2026-12-11,직접,직접 유입,(direct),(none),(direct),mobile,6,5,4,4,0,6
+startup,2026-12-12,직접,직접 유입,(direct),(none),(direct),mobile,2,2,2,1,0,2
