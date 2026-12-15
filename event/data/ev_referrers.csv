@@ -180,6 +180,7 @@ skinopen,2026-12-09,(없음: 직접·이메일·앱 내 브라우저),직접·�
 skinopen,2026-12-09,www.gabiacns.com,자사 사이트,desktop,1,1
 skinopen,2026-12-10,www.gabiacns.com,자사 사이트,desktop,1,1
 skinopen,2026-12-11,www.firstmall.kr,자사 사이트,desktop,2,2
+skinopen,2026-12-14,www.firstmall.kr,자사 사이트,desktop,1,1
 php,2026-10-23,(없음: 직접·이메일·앱 내 브라우저),직접·알 수 없음,desktop,11,11
 php,2026-10-23,search.naver.com,검색,desktop,7,6
 php,2026-10-23,m.search.naver.com,검색,mobile,6,6
@@ -449,6 +450,8 @@ php,2026-12-11,search.naver.com,검색,desktop,1,1
 php,2026-12-12,(없음: 직접·이메일·앱 내 브라우저),직접·알 수 없음,desktop,1,1
 php,2026-12-13,(없음: 직접·이메일·앱 내 브라우저),직접·알 수 없음,desktop,1,1
 php,2026-12-13,m.search.naver.com,검색,mobile,1,1
+php,2026-12-14,www.gabiacns.com,자사 사이트,desktop,4,2
+php,2026-12-14,(없음: 직접·이메일·앱 내 브라우저),직접·알 수 없음,desktop,3,3
 hanjin,2026-11-16,(없음: 직접·이메일·앱 내 브라우저),직접·알 수 없음,desktop,1,1
 hanjin,2026-11-26,(없음: 직접·이메일·앱 내 브라우저),직접·알 수 없음,mobile,1,1
 hanjin,2026-11-26,m.blog.naver.com,블로그·SNS,mobile,1,1
@@ -507,3 +510,7 @@ hanjin,2026-12-13,(없음: 직접·이메일·앱 내 브라우저),직접·알 
 hanjin,2026-12-13,blog.naver.com,블로그·SNS,desktop,1,1
 hanjin,2026-12-13,m.blog.naver.com,블로그·SNS,mobile,1,1
 hanjin,2026-12-14,(없음: 직접·이메일·앱 내 브라우저),직접·알 수 없음,desktop,2,2
+hanjin,2026-12-14,m.blog.naver.com,블로그·SNS,mobile,1,1
+hanjin,2026-12-14,www.esellers.co.kr,자사 사이트,desktop,1,1
+hanjin,2026-12-15,(없음: 직접·이메일·앱 내 브라우저),직접·알 수 없음,desktop,1,1
+hanjin,2026-12-15,m.blog.naver.com,블로그·SNS,mobile,1,1
