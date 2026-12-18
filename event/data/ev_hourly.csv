@@ -349,6 +349,7 @@ startup,2026-12-16,8,직접,직접 유입,mobile,1
 startup,2026-12-16,11,직접,직접 유입,desktop,1
 startup,2026-12-16,20,기타 추천,m.search.naver.com,mobile,1
 startup,2026-12-16,23,직접,직접 유입,mobile,1
+startup,2026-12-17,10,직접,직접 유입,mobile,1
 skinopen,2026-11-10,17,UTM 캠페인,카카오,mobile,9
 skinopen,2026-11-10,17,UTM 캠페인,카카오,desktop,5
 skinopen,2026-11-10,17,UTM 캠페인,유튜브,desktop,4
@@ -507,6 +508,7 @@ php,2026-12-02,14,검색,네이버 (광고·블로그·검색),desktop,2
 php,2026-12-02,15,직접,직접 유입,desktop,2
 php,2026-12-16,15,UTM 캠페인,가비아 배너,desktop,2
 php,2026-12-16,18,UTM 캠페인,가비아 배너,desktop,2
+php,2026-12-17,14,UTM 캠페인,가비아 배너,desktop,2
 php,2026-10-23,10,직접,직접 유입,desktop,1
 php,2026-10-23,15,검색,네이버 (광고·블로그·검색),desktop,1
 php,2026-10-23,16,검색,네이버 (광고·블로그·검색),desktop,1
@@ -1059,6 +1061,12 @@ php,2026-12-16,15,직접,직접 유입,desktop,1
 php,2026-12-16,16,UTM 캠페인,가비아 배너,desktop,1
 php,2026-12-16,22,UTM 캠페인,프리홈 배너,desktop,1
 php,2026-12-17,2,UTM 캠페인,프리홈 배너,desktop,1
+php,2026-12-17,8,UTM 캠페인,가비아 배너,desktop,1
+php,2026-12-17,9,UTM 캠페인,가비아 배너,desktop,1
+php,2026-12-17,12,UTM 캠페인,가비아 배너,desktop,1
+php,2026-12-17,15,UTM 캠페인,가비아 배너,desktop,1
+php,2026-12-17,17,UTM 캠페인,가비아 배너,mobile,1
+php,2026-12-17,22,UTM 캠페인,가비아 배너,desktop,1
 hanjin,2026-11-30,16,UTM 캠페인,카카오,mobile,14
 hanjin,2026-11-30,16,UTM 캠페인,카카오,desktop,10
 hanjin,2026-11-26,17,UTM 캠페인,유튜브,desktop,2
@@ -1074,6 +1082,7 @@ hanjin,2026-12-04,16,검색,네이버 (광고·블로그·검색),desktop,2
 hanjin,2026-12-07,17,검색,네이버 (광고·블로그·검색),desktop,2
 hanjin,2026-12-09,14,검색,네이버 (광고·블로그·검색),desktop,2
 hanjin,2026-12-14,0,UTM 캠페인,클릭엔,desktop,2
+hanjin,2026-12-17,12,검색,네이버 (광고·블로그·검색),mobile,2
 hanjin,2026-11-16,14,검색,네이버 (광고·블로그·검색),desktop,1
 hanjin,2026-11-26,16,UTM 캠페인,카카오,mobile,1
 hanjin,2026-11-26,23,검색,네이버 (광고·블로그·검색),mobile,1
@@ -1188,3 +1197,9 @@ hanjin,2026-12-16,21,UTM 캠페인,카카오,tablet,1
 hanjin,2026-12-17,5,검색,네이버 (광고·블로그·검색),mobile,1
 hanjin,2026-12-17,6,검색,네이버 (광고·블로그·검색),mobile,1
 hanjin,2026-12-17,7,검색,네이버 (광고·블로그·검색),mobile,1
+hanjin,2026-12-17,11,검색,네이버 (광고·블로그·검색),mobile,1
+hanjin,2026-12-17,15,검색,네이버 (광고·블로그·검색),desktop,1
+hanjin,2026-12-17,15,검색,네이버 (광고·블로그·검색),mobile,1
+hanjin,2026-12-17,16,UTM 캠페인,카카오,mobile,1
+hanjin,2026-12-17,16,검색,네이버 (광고·블로그·검색),desktop,1
+hanjin,2026-12-17,19,검색,네이버 (광고·블로그·검색),mobile,1
