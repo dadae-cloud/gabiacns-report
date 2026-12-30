@@ -353,6 +353,7 @@ startup,2026-12-17,10,직접,직접 유입,mobile,1
 startup,2026-12-21,13,검색,네이버 (광고·블로그·검색),desktop,1
 startup,2026-12-24,10,직접,직접 유입,desktop,1
 startup,2026-12-25,9,직접,직접 유입,desktop,1
+startup,2026-12-28,17,검색,네이버 (광고·블로그·검색),desktop,1
 skinopen,2026-11-10,17,UTM 캠페인,카카오,mobile,9
 skinopen,2026-11-10,17,UTM 캠페인,카카오,desktop,5
 skinopen,2026-11-10,17,UTM 캠페인,유튜브,desktop,4
@@ -524,6 +525,11 @@ php,2026-12-23,18,UTM 캠페인,가비아 배너,desktop,2
 php,2026-12-23,19,UTM 캠페인,가비아 배너,desktop,2
 php,2026-12-24,13,UTM 캠페인,가비아 배너,desktop,2
 php,2026-12-26,22,UTM 캠페인,프리홈 배너,desktop,2
+php,2026-12-28,11,UTM 캠페인,가비아 배너,desktop,2
+php,2026-12-28,13,UTM 캠페인,가비아 배너,desktop,2
+php,2026-12-28,14,UTM 캠페인,가비아 배너,desktop,2
+php,2026-12-29,15,UTM 캠페인,가비아 배너,desktop,2
+php,2026-12-30,1,UTM 캠페인,가비아 배너,desktop,2
 php,2026-10-23,10,직접,직접 유입,desktop,1
 php,2026-10-23,15,검색,네이버 (광고·블로그·검색),desktop,1
 php,2026-10-23,16,검색,네이버 (광고·블로그·검색),desktop,1
@@ -1130,8 +1136,19 @@ php,2026-12-25,18,UTM 캠페인,가비아 배너,desktop,1
 php,2026-12-26,12,UTM 캠페인,가비아 배너,desktop,1
 php,2026-12-26,13,UTM 캠페인,가비아 배너,desktop,1
 php,2026-12-27,10,UTM 캠페인,가비아 배너,desktop,1
+php,2026-12-28,9,UTM 캠페인,가비아 배너,desktop,1
+php,2026-12-28,10,UTM 캠페인,가비아 배너,desktop,1
+php,2026-12-28,12,UTM 캠페인,가비아 배너,desktop,1
+php,2026-12-28,17,UTM 캠페인,가비아 배너,desktop,1
+php,2026-12-28,23,UTM 캠페인,가비아 배너,desktop,1
+php,2026-12-29,9,UTM 캠페인,가비아 배너,desktop,1
+php,2026-12-29,11,UTM 캠페인,프리홈 배너,desktop,1
+php,2026-12-29,11,UTM 캠페인,가비아 배너,desktop,1
+php,2026-12-29,16,UTM 캠페인,가비아 배너,desktop,1
+php,2026-12-29,17,UTM 캠페인,가비아 배너,desktop,1
 hanjin,2026-11-30,16,UTM 캠페인,카카오,mobile,14
 hanjin,2026-11-30,16,UTM 캠페인,카카오,desktop,10
+hanjin,2026-12-29,7,UTM 캠페인,이셀러스,mobile,3
 hanjin,2026-11-26,17,UTM 캠페인,유튜브,desktop,2
 hanjin,2026-11-30,17,UTM 캠페인,카카오,mobile,2
 hanjin,2026-11-30,18,UTM 캠페인,카카오,mobile,2
@@ -1150,6 +1167,7 @@ hanjin,2026-12-18,16,검색,네이버 (광고·블로그·검색),desktop,2
 hanjin,2026-12-21,17,검색,네이버 (광고·블로그·검색),mobile,2
 hanjin,2026-12-21,18,UTM 캠페인,이셀러스,desktop,2
 hanjin,2026-12-25,8,직접,직접 유입,desktop,2
+hanjin,2026-12-28,14,검색,네이버 (광고·블로그·검색),desktop,2
 hanjin,2026-11-16,14,검색,네이버 (광고·블로그·검색),desktop,1
 hanjin,2026-11-26,16,UTM 캠페인,카카오,mobile,1
 hanjin,2026-11-26,23,검색,네이버 (광고·블로그·검색),mobile,1
@@ -1314,3 +1332,23 @@ hanjin,2026-12-26,16,UTM 캠페인,퍼스트몰 배너,desktop,1
 hanjin,2026-12-26,17,검색,네이버 (광고·블로그·검색),desktop,1
 hanjin,2026-12-27,16,검색,네이버 (광고·블로그·검색),mobile,1
 hanjin,2026-12-28,1,검색,네이버 (광고·블로그·검색),desktop,1
+hanjin,2026-12-28,9,UTM 캠페인,이셀러스,desktop,1
+hanjin,2026-12-28,10,검색,네이버 (광고·블로그·검색),desktop,1
+hanjin,2026-12-28,11,검색,네이버 (광고·블로그·검색),desktop,1
+hanjin,2026-12-28,11,검색,네이버 (광고·블로그·검색),mobile,1
+hanjin,2026-12-28,15,UTM 캠페인,이셀러스,desktop,1
+hanjin,2026-12-28,20,검색,네이버 (광고·블로그·검색),mobile,1
+hanjin,2026-12-29,8,UTM 캠페인,이셀러스,mobile,1
+hanjin,2026-12-29,9,직접,직접 유입,desktop,1
+hanjin,2026-12-29,9,UTM 캠페인,이셀러스,desktop,1
+hanjin,2026-12-29,11,직접,직접 유입,desktop,1
+hanjin,2026-12-29,11,검색,네이버 (광고·블로그·검색),desktop,1
+hanjin,2026-12-29,11,검색,네이버 (광고·블로그·검색),mobile,1
+hanjin,2026-12-29,12,직접,직접 유입,desktop,1
+hanjin,2026-12-29,12,검색,네이버 (광고·블로그·검색),mobile,1
+hanjin,2026-12-29,13,UTM 캠페인,이셀러스,desktop,1
+hanjin,2026-12-29,14,검색,네이버 (광고·블로그·검색),desktop,1
+hanjin,2026-12-29,15,검색,네이버 (광고·블로그·검색),mobile,1
+hanjin,2026-12-29,16,검색,네이버 (광고·블로그·검색),desktop,1
+hanjin,2026-12-29,17,검색,네이버 (광고·블로그·검색),desktop,1
+hanjin,2026-12-29,23,직접,직접 유입,desktop,1
